@@ -15,11 +15,11 @@ Building websites, learning new things, and growing one project at a time ✨
 
 I'm a Computer Engineering student at KMITL Prince of Chumphon Campus. I enjoy creating useful, responsive websites and learning how the frontend and backend work together.
 
-- 💻 Interested in Full Stack Development
-- 🌱 Learning through hands-on projects
-- 🎀 Looking for a Full Stack Developer internship
+-  Interested in Full Stack Development
+-  Learning through hands-on projects
+-  Looking for a Full Stack Developer internship
 
-### 🧁 My toolbox
+###  My toolbox
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
@@ -33,12 +33,12 @@ I'm a Computer Engineering student at KMITL Prince of Chumphon Campus. I enjoy c
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### 💌 Projects
+###  Projects
 
-🏠 **Dorm Hub** — A web application that helps students explore dorms and send booking requests.
+ **Dorm Hub** — A web application that helps students explore dorms and send booking requests.
 
-🤖 **Hirely** — An AI-assisted tool for comparing resumes with job descriptions.
+ **Hirely** — An AI-assisted tool for comparing resumes with job descriptions.
 
-🌸 **Natchaya Portfolio** — My bilingual, responsive portfolio website. [Visit →](https://natchaya-portfolio-two.vercel.app/)
+  **Natchaya Portfolio** — My bilingual, responsive portfolio website. [Visit →](https://natchaya-portfolio-two.vercel.app/)
 
 <div align="center">♡ Thanks for visiting my little corner of GitHub ♡</div>
