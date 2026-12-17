@@ -1,35 +1,36 @@
 <div align="center">
 
-# 🌸 Hi, I'm Natchaya!
+# 🎀 Natchaya's little code space
 
-**Computer Engineering Student · Aspiring Full Stack Developer**
+`dream` · `design` · `develop` ✨
 
-Building websites, learning new things, and growing one project at a time ✨
+Computer Engineering student with a passion for building websites.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ff69a6?style=for-the-badge&logo=vercel&logoColor=white)](https://natchaya-portfolio-two.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-ea5a91?style=for-the-badge&logo=gmail&logoColor=white)](mailto:champanatchaya@gmail.com)
+[🌷 My portfolio](https://natchaya-portfolio-two.vercel.app/) · [💌 Say hello](mailto:champanatchaya@gmail.com)
 
 </div>
 
-### 🌷 A little about me
+```javascript
+const natchaya = {
+  role: "Aspiring Full Stack Developer",
+  education: "Computer Engineering at KMITL Prince of Chumphon Campus",
+  interests: ["web development", "building useful projects"],
+  currentlyLookingFor: "Full Stack Developer internship",
+  motto: "Keep learning, one project at a time ✨"
+};
+```
 
-I'm a Computer Engineering student at KMITL Prince of Chumphon Campus. I enjoy creating useful, responsive websites and learning how the frontend and backend work together.
+### 🛠️ Things I work with
 
-- 💻 Interested in Full Stack Development
-- 🌱 Learning through hands-on projects
-- 🎀 Looking for a Full Stack Developer internship
+**Frontend:** HTML · CSS · JavaScript · TypeScript · React · Next.js · Tailwind CSS  
+**Backend & tools:** Python · PostgreSQL · Docker · GitHub
 
-### 🧁 My toolbox
+### 🗂️ From my project shelf
 
-`HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js`  
-`Tailwind CSS` `Python` `PostgreSQL` `Docker` `GitHub`
+| Project | What it does |
+| --- | --- |
+| 🏠 Dorm Hub | Helps students explore dorms and request bookings. |
+| 🤖 Hirely | Compares resumes with job descriptions using AI. |
+| 🌸 [Natchaya Portfolio](https://natchaya-portfolio-two.vercel.app/) | Shares my projects, skills, and education in Thai and English. |
 
-### 💌 Projects
-
-🏠 **Dorm Hub** — A web application that helps students explore dorms and send booking requests.
-
-🤖 **Hirely** — An AI-assisted tool for comparing resumes with job descriptions.
-
-🌸 **Natchaya Portfolio** — My bilingual, responsive portfolio website. [Visit →](https://natchaya-portfolio-two.vercel.app/)
-
-<div align="center">♡ Thanks for visiting my little corner of GitHub ♡</div>
+<div align="center">Made with curiosity, coffee, and a little bit of pink ☕🩷</div>
