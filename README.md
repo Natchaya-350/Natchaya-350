@@ -1,41 +1,35 @@
 <div align="center">
 
-# 𐙚 Welcome to Natchaya's garden 🌷
+# 🌸 Hi, I'm Natchaya!
 
-### Growing ideas into websites, one project at a time 🌱
+**Computer Engineering Student · Aspiring Full Stack Developer**
 
-**Computer Engineering Student**  
-Aspiring Full Stack Developer · KMITL Prince of Chumphon Campus
+Building websites, learning new things, and growing one project at a time ✨
 
-[🌸 Visit my portfolio](https://natchaya-portfolio-two.vercel.app/) &nbsp; | &nbsp; [💌 Contact me](mailto:champanatchaya@gmail.com)
-
----
-
-### 🩷 About me
-
-Hello! I'm Natchaya. I enjoy learning by building web applications and exploring how different technologies come together to create helpful experiences.
-
-I'm looking for a **Full Stack Developer internship** where I can learn, contribute, and grow. ✨
-
-### 🌼 My skills
-
-🌷 **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS  
-🌿 **Backend & data:** Python, PostgreSQL  
-🧰 **Tools:** Docker, GitHub, Microsoft Word, Excel, PowerPoint
-
-### 🪴 Featured projects
-
-🏠 **Dorm Hub**  
-A web application for finding dorms, comparing options, and requesting bookings.
-
-🤖 **Hirely**  
-An AI-assisted resume analysis tool for comparing skills with job descriptions.
-
-🌸 **[Natchaya Portfolio](https://natchaya-portfolio-two.vercel.app/)**  
-A responsive personal website available in Thai and English.
-
----
-
-Thank you for stopping by! 🐰💗
+[![Portfolio](https://img.shields.io/badge/Portfolio-ff69a6?style=for-the-badge&logo=vercel&logoColor=white)](https://natchaya-portfolio-two.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-ea5a91?style=for-the-badge&logo=gmail&logoColor=white)](mailto:champanatchaya@gmail.com)
 
 </div>
+
+### 🌷 A little about me
+
+I'm a Computer Engineering student at KMITL Prince of Chumphon Campus. I enjoy creating useful, responsive websites and learning how the frontend and backend work together.
+
+- 💻 Interested in Full Stack Development
+- 🌱 Learning through hands-on projects
+- 🎀 Looking for a Full Stack Developer internship
+
+### 🧁 My toolbox
+
+`HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js`  
+`Tailwind CSS` `Python` `PostgreSQL` `Docker` `GitHub`
+
+### 💌 Projects
+
+🏠 **Dorm Hub** — A web application that helps students explore dorms and send booking requests.
+
+🤖 **Hirely** — An AI-assisted tool for comparing resumes with job descriptions.
+
+🌸 **Natchaya Portfolio** — My bilingual, responsive portfolio website. [Visit →](https://natchaya-portfolio-two.vercel.app/)
+
+<div align="center">♡ Thanks for visiting my little corner of GitHub ♡</div>
